@@ -35,13 +35,13 @@ Python의 Geopandas 패키지 공간 데이터를 다루고, 공간 분석에 �
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 01. **공간 데이터 기초** | GeoDataFrame, CRS, Buffer | [`geospatial_analysis_01.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_01.ipynb) |
-| 02. **공간 객체** | Point, LineString, Polygon | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
-| 03. **공간 조인** | Geocoding, Spatial Join, Within | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
-| 04. **공간 연산** | Overlay, Clip, Dissolve | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
-| 05. **지도 시각화** | Quantiles, Natural Breaks, Folium | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
-| 06. **도로망 분석** | OSMnx, NetworkX, Shortest Path | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
-| 07. **래스터 처리** | Rasterio, rioxarray, Mosaic | [`geospatial_analysis_02.ipynb`](%EC%8B%A4%EC%8A%B5/codes/geospatial_analysis_02.ipynb) |
+| 01. **공간 데이터 기초** | GeoDataFrame, CRS, Buffer | `geospatial_analysis_01.ipynb` |
+| 02. **공간 객체** | Point, LineString, Polygon | `geospatial_analysis_02.ipynb` |
+| 03. **공간 조인** | Geocoding, Spatial Join, Within | `geospatial_analysis_02.ipynb` |
+| 04. **공간 연산** | Overlay, Clip, Dissolve | `geospatial_analysis_02.ipynb` |
+| 05. **지도 시각화** | Quantiles, Natural Breaks, Folium | `geospatial_analysis_02.ipynb` |
+| 06. **도로망 분석** | OSMnx, NetworkX, Shortest Path | `geospatial_analysis_02.ipynb` |
+| 07. **래스터 처리** | Rasterio, rioxarray, Mosaic | `geospatial_analysis_02.ipynb` |
 
 [공간분석 실습 노트북](실습/codes/)
 
