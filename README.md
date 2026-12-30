@@ -4,6 +4,8 @@
 
 Python의 Geopandas 패키지 공간 데이터를 다루고, 공간 분석에 필요한 주요 이론적 개념과 분석 알고리즘 학습 · 실습 기록
 
+**학습 기간** 2026.07.10 ~ 2026.07.19
+
 
 **학습 목표**
 - 거리나 면적을 계산할 때 **좌표계**가 미치는 영향 이해
@@ -35,15 +37,13 @@ Python의 Geopandas 패키지 공간 데이터를 다루고, 공간 분석에 �
 
 | 주제 | 내용 | 실습 |
 | --- | --- | --- |
-| 01. **공간 데이터 기초** | GeoDataFrame, CRS, Buffer | `geospatial_analysis_01.ipynb` |
-| 02. **공간 객체** | Point, LineString, Polygon | `geospatial_analysis_02.ipynb` |
-| 03. **공간 조인** | Geocoding, Spatial Join, Within | `geospatial_analysis_02.ipynb` |
-| 04. **공간 연산** | Overlay, Clip, Dissolve | `geospatial_analysis_02.ipynb` |
-| 05. **지도 시각화** | Quantiles, Natural Breaks, Folium | `geospatial_analysis_02.ipynb` |
-| 06. **도로망 분석** | OSMnx, NetworkX, Shortest Path | `geospatial_analysis_02.ipynb` |
-| 07. **래스터 처리** | Rasterio, rioxarray, Mosaic | `geospatial_analysis_02.ipynb` |
-
-[공간분석 실습 노트북](실습/codes/)
+| 01. **공간 데이터 기초** | GeoDataFrame, CRS, Buffer | [`geospatial_analysis_01.ipynb`](실습/codes/geospatial_analysis_01.ipynb) |
+| 02. **공간 객체** | Point, LineString, Polygon | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
+| 03. **공간 조인** | Geocoding, Spatial Join, Within | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
+| 04. **공간 연산** | Overlay, Clip, Dissolve | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
+| 05. **지도 시각화** | Quantiles, Natural Breaks, Folium | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
+| 06. **도로망 분석** | OSMnx, NetworkX, Shortest Path | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
+| 07. **래스터 처리** | Rasterio, rioxarray, Mosaic | [`geospatial_analysis_02.ipynb`](실습/codes/geospatial_analysis_02.ipynb) |
 
 실습에 사용한 원자료와 강의 배포 파일은 포함하지 않습니다. 원본 교재와 예제 데이터는 아래 강의 페이지에서 확인할 수 있습니다.
 
